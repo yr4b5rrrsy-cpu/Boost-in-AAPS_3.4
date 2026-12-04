@@ -9,7 +9,6 @@ on:
         description: 'Select Boost release'
         required: true
         default: '4.0.0-boost-6.4.0'
-      type: string
 env:
   BOOST_REPO: Diabettech/Boost
   BUILD_VARIANT: fullRelease
